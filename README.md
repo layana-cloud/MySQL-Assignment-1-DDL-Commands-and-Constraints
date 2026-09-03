@@ -1,4 +1,6 @@
 # MySQL-Assignment-1-DDL-Commands-and-Constraints
+https://drive.google.com/drive/folders/1QztkcOu4gJOzwuxDypnKWftOl7Cn_ScA?usp=drive_link
+
 DDL Commands
 1)	Table Creation (CREATE): Write the SQL statements to create a database named “employee” and the following tables based on the provided schema:
 	Departments 
